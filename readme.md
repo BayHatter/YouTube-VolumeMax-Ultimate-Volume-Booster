@@ -37,7 +37,7 @@ Designed for music, videos, podcasts, tutorials, movies, and live streams, YouTu
 |---|---|
 | Google Chrome | Available |
 | Mozilla Firefox | Coming Soon |
-| Microsoft Edge | Coming Soon |
+| Microsoft Edge | [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/youtube-volumemax-%E2%80%93-ultim/amgckiocbcmeikhbbegmlcdddeinklkp) |
 
 ## Installation
 
